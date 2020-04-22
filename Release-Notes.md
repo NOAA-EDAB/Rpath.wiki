@@ -57,3 +57,6 @@
 - Fixed issue with consumption calculations due to the addition of diet import in the diet matrix.
 
 Did not keep good track of notes prior to version 0.0.0.9003 - My Bad
+
+The initial files were the code sent by Kerim to Sean on March 31, 2014 (ecopath_sim_r_v0_04_toSean_31_03_14.zip)
+Files have been renamed to drop the version number and take advantage of this VCS.
