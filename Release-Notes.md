@@ -1,3 +1,15 @@
+### v0.9.0
+- Added Ecosense routines and vignettes
+- Added example ecosystems
+- Added Unit Tests
+- Fixed bug in stanza month calculations that affected some species
+- Changed versioning to reflect near-release status.
+
+### 0.0.1.3
+- Added bioenergetic code
+- adjust functions can now supply values by individual months rather than by years
+
+
 ### v0.0.1.2
 - Added BAB to multistanzas
 - adjust.scenario can be applied to multiple groups at once rather than one at a time.
