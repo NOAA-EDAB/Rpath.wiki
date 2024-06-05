@@ -1,3 +1,6 @@
+### v0.9.1
+- New function documentation added
+
 ### v0.9.0
 - Added Ecosense routines and vignettes
 - Added example ecosystems
