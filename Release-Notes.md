@@ -8,7 +8,7 @@
 - Fixed bug in stanza month calculations that affected some species
 - Changed versioning to reflect near-release status.
 
-### 0.0.1.3
+### v0.0.1.3
 - Added bioenergetic code
 - adjust functions can now supply values by individual months rather than by years
 
