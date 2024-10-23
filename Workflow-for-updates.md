@@ -1,4 +1,4 @@
-Create a new task specfici branch off `dev`
+Create a new task specific branch off `dev`
 
 Implement your task in your branch. Ensure that you pull `dev` into your branch regularly.
 
