@@ -1,12 +1,32 @@
-Create a new task specific branch off `dev`
+## Developer instructions:
 
-Implement your task in your branch. Ensure that you pull `dev` into your branch regularly.
+* Create a new task specific branch off `dev`
 
-Before creating a pull request back into `dev` ensure that your branch is otherwise up to date with `dev`
+* Implement your task in your branch. Ensure that you pull `dev` into your branch regularly.
 
-Create a pull request into `dev` and assign a reviewer.
+* Before creating a pull request back into `dev` ensure that your branch is otherwise up to date with `dev`
 
-Reviewer instructions:
+* Create a pull request into `dev` and assign at least one reviewer.  
+
+* Pull requests should explicitly state the issue addressed and the expected behavior from the changes. Please link the pull request to an Rpath issue where possible using the Development menu on the right hand side of the Pull Request screen.
+
+## Reviewer instructions:
+
+* Clone repo locally
+
+* Switch to task specific branch
+
+* Build Rpath locally from task specific branch
+
+* Test new feature locally to validate expected behavior
+
+* Evaluate whether unrelated behavior is still as expected (develop automated tests for this?)
+
+* Note any unexpected behavior, error messages, etc as specifically as possible in a review comment. If there is unexpected behavior, *do not* approve the pull request or pull it into `dev`
+
+* If all works as expected, note that in the review and click "approve" in the review panel
+
+* We may limit the ability to merge pull requests to a couple of people
 
 
 
