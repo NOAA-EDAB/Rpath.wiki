@@ -28,6 +28,8 @@
 
 * We may limit the ability to merge pull requests to a couple of people
 
+## After merging
 
+* Delete the task specific branch
 
 
