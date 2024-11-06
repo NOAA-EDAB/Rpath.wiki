@@ -20,7 +20,7 @@
 
 * Test new feature locally to validate expected behavior
 
-* Run unit tests locally (instructions)
+* Run unit tests locally ([instructions](https://github.com/NOAA-EDAB/Rpath/wiki/Running-Unit-Tests))
 
 * Evaluate whether unrelated behavior is still as expected (develop automated tests for this?)
 
