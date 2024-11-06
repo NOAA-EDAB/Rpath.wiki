@@ -20,6 +20,8 @@
 
 * Test new feature locally to validate expected behavior
 
+* Run unit tests locally (instructions)
+
 * Evaluate whether unrelated behavior is still as expected (develop automated tests for this?)
 
 * Note any unexpected behavior, error messages, etc as specifically as possible in a review comment. Add code used or link to code used to test the feature in the review comment. If there is unexpected behavior, *do not* approve the pull request or pull it into `dev`
