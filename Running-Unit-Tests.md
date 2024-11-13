@@ -6,4 +6,4 @@ Unit tests can be run manually by pressing either the Test or Check buttons unde
 
 2. Automatically
 
-Unit tests are run automatically via git actions when the user does a push or pull request.
+Unit tests are run automatically via git actions when the user does a push to main, master, UnitTests, or dev or a pull request to main, master, or dev.
